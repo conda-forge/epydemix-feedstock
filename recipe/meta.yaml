@@ -1,5 +1,5 @@
 {% set name = "epydemix" %}
-{% set version = "1.5.0" %}
+{% set version = "1.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/epydemix-{{ version }}.tar.gz
-  sha256: dec3cb7aa525c4f1bf279c066000bfd96f17b108b78143e3b40df7b2b75ed83a
+  sha256: 24a10430f62e9f68a2feb8b95708c5336aee3b3ab58ff47eac8ce38d3f3a7e5c
 
 build:
   noarch: python
